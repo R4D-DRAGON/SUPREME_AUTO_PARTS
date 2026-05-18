@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Supreme Auto Parts</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<div class="logo">SUPREME AUTO PARTS</div>
+
+<nav>
+<a onclick="showPage('home')">Home</a>
+<a onclick="showPage('productsPage')">Products</a>
+<a onclick="showPage('services')">Services</a>
+<a onclick="showPage('about')">About</a>
+<a onclick="showPage('contact')">Contact</a>
+<a onclick="showPage('sellparts')">Sell Parts</a>
+<a onclick="showPage('repairhub')">Repair Hub</a>
+<button class="search-icon-btn" onclick="toggleSearch()">🔍</button>
+
+<button id="loginBtn" onclick="showPage('login')">Login</button>
+<button id="signupBtn" onclick="showPage('signup')">Signup</button>
+
+<span id="welcome"></span>
+</nav>
+</header>
+
+<section id="home" class="page active">
+
+<div class="hero">
+<div>
+<h1>Professional Vehicle Parts Business</h1>
+<p>Buy & Sell Genuine Vehicle Parts Across Sri Lanka</p>
+<button class="btn" onclick="showPage('productsPage')">Explore Products</button>
+</div>
+</div>
+
+<div style="padding:60px 20px;">
+<h2 class="title">Why Choose Us</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="card-content">
+<h3>Original Parts</h3>
+<p>100% genuine imported vehicle parts.</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<h3>Fast Delivery</h3>
+<p>Islandwide delivery within 24 hours.</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<h3>Best Prices</h3>
+<p>Wholesale and retail prices available.</p>
+</div>
+</div>
+
+</div>
+
+<div class="stats">
+<div class="stat"><h2>5000+</h2><p>Products</p></div>
+<div class="stat"><h2>3200+</h2><p>Customers</p></div>
+<div class="stat"><h2>250+</h2><p>Suppliers</p></div>
+<div class="stat"><h2>24/7</h2><p>Support</p></div>
+</div>
+
+</div>
+</section>
+
+<section id="productsPage" class="page">
+<h2 class="title">Vehicle Parts</h2>
+
+<div class="search-bar hidden-search" id="searchBar">
+<input type="text" id="searchInput" placeholder="Search vehicle parts...">
+<button class="btn" onclick="searchProducts()">Search</button>
+</div>
+
+
+<div id="products" class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=1000">
+<div class="card-content">
+<h3>Turbo Charger</h3>
+<p>High performance turbo charger for sports vehicles.</p>
+<h4>$450</h4>
+<button class="btn" onclick="viewProduct('Turbo Charger','$450','Engine Parts','https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=1000','High performance turbo charger for sports vehicles')">View Details</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1000">
+<div class="card-content">
+<h3>LED Headlights</h3>
+<p>Bright LED headlights with modern technology.</p>
+<h4>$150</h4>
+<button class="btn" onclick="viewProduct('LED Headlights','$150','Lighting','https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1000','Bright LED headlights with modern technology')">View Details</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1000">
+<div class="card-content">
+<h3>Brake Pads</h3>
+<p>Heavy duty brake pads for all vehicles.</p>
+<h4>$90</h4>
+<button class="btn" onclick="viewProduct('Brake Pads','$90','Brake System','https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1000','Heavy duty brake pads for all vehicles')">View Details</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1000">
+<div class="card-content">
+<h3>Alloy Wheels</h3>
+<p>Imported premium alloy wheel set.</p>
+<h4>$380</h4>
+<button class="btn" onclick="viewProduct('Alloy Wheels','$380','Wheels','https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1000','Imported premium alloy wheel set')">View Details</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?q=80&w=1000">
+<div class="card-content">
+<h3>Car Battery</h3>
+<p>Long lasting vehicle battery.</p>
+<h4>$120</h4>
+<button class="btn" onclick="viewProduct('Car Battery','$120','Electrical','https://images.unsplash.com/photo-1486006920555-c77dcf18193c?q=80&w=1000','Long lasting vehicle battery')">View Details</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1613214149922-f1809c99b414?q=80&w=1000">
+<div class="card-content">
+<h3>Engine Oil</h3>
+<p>Premium synthetic engine oil.</p>
+<h4>$35</h4>
+<button class="btn" onclick="viewProduct('Engine Oil','$35','Oil & Fluids','https://images.unsplash.com/photo-1613214149922-f1809c99b414?q=80&w=1000','Premium synthetic engine oil')">View Details</button>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="services" class="page">
+<h2 class="title">Our Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="card-content">
+<h3>Wholesale Supply</h3>
+<p>Bulk supply for garages and dealers.</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<h3>Retail Selling</h3>
+<p>Direct customer vehicle parts selling.</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<h3>Import Service</h3>
+<p>Imported genuine spare parts available.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="about" class="page">
+<h2 class="title">About Our Business</h2>
+
+<div class="form-box">
+<p style="line-height:1.8;">
+Supreme Auto Parts is a modern vehicle parts business platform in Sri Lanka.
+We buy and sell genuine engine parts, brake systems, alloy wheels,
+lights and accessories for all vehicle brands.
+</p>
+</div>
+</section>
+
+<section id="contact" class="page">
+<h2 class="title">Contact Us</h2>
+
+<div class="form-box">
+<input placeholder="Your Name">
+<input placeholder="Your Email">
+<textarea placeholder="Message"></textarea>
+<button class="btn">Send Message</button>
+</div>
+</section>
+
+<section id="login" class="page">
+<div class="form-box">
+<h2>Login</h2>
+
+<input id="lemail" placeholder="Email">
+<input id="lpassword" type="password" placeholder="Password">
+
+<button class="btn" onclick="login()">Login</button>
+
+<p id="loginmsg"></p>
+</div>
+</section>
+
+<section id="signup" class="page">
+<div class="form-box">
+<h2>Create Account</h2>
+
+<input id="sname" placeholder="Full Name">
+<input id="semail" placeholder="Email">
+<input id="spassword" type="password" placeholder="Password">
+
+<button class="btn" onclick="signup()">Signup</button>
+
+<p id="signupmsg"></p>
+</div>
+</section>
+
+
+<section id="sellparts" class="page">
+<h2 class="title">Sell Your Vehicle Parts</h2>
+
+<div class="sell-box">
+<h2>Upload Your Vehicle Part</h2>
+
+<input placeholder="Part Name">
+<input placeholder="Price">
+<input placeholder="Vehicle Model">
+<input placeholder="Phone Number">
+<textarea placeholder="Part Description"></textarea>
+
+<button class="btn" onclick="submitPart()">Submit Part</button>
+</div>
+</section>
+
+
+<section id="repairhub" class="page">
+<h2 class="title">Repair Hub</h2>
+
+<div class="repair-grid">
+
+<div class="repair-card">
+<div class="repair-icon">🔧</div>
+<h3>Engine Repair</h3>
+<p>Customers can send repair requests directly to mechanics.</p>
+<button class="btn">Send Request</button>
+</div>
+
+<div class="repair-card">
+<div class="repair-icon">🚗</div>
+<h3>Accident Vehicle</h3>
+<p>Upload broken vehicle details for fast mechanic support.</p>
+<button class="btn">Find Mechanics</button>
+</div>
+
+<div class="repair-card">
+<div class="repair-icon">⚙️</div>
+<h3>Garage Services</h3>
+<p>Professional garages can receive customer notifications.</p>
+<button class="btn">Open Services</button>
+</div>
+
+<div class="repair-card">
+<div class="repair-icon">🛠️</div>
+<h3>Emergency Repairs</h3>
+<p>Fast emergency support and roadside repair service.</p>
+<button class="btn">Call Support</button>
+</div>
+
+</div>
+
+<div class="mechanic-box">
+<h2>Notify Mechanics</h2>
+
+<input placeholder="Vehicle Problem">
+<input placeholder="Vehicle Model">
+<input placeholder="Your Phone Number">
+<textarea placeholder="Explain the issue"></textarea>
+
+<button class="btn" onclick="sendMechanicAlert()">Send To Mechanics</button>
+</div>
+
+</section>
+
+<footer>
+<h2>SUPREME AUTO PARTS</h2>
+<p style="margin-top:10px;">Professional vehicle parts ecommerce platform with modern UI.</p><p>Buy, Sell & Import Genuine Vehicle Parts Across Sri Lanka.</p>
+</footer>
+
+<script src="script.js"></script>
+
+
+<div class="modal" id="productModal">
+<div class="modal-content">
+<img id="modalImage" src="">
+<div class="modal-body">
+<span class="close-btn" onclick="closeModal()">&times;</span>
+<h2 id="modalTitle"></h2>
+<h3 id="modalPrice"></h3>
+<p><strong>Category:</strong> <span id="modalCategory"></span></p>
+<p id="modalDescription"></p>
+<button class="btn">Add To Cart</button>
+</div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
